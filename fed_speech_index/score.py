@@ -127,14 +127,16 @@ class RateLimiter:
             self.starts = [now] * self.per_minute
 
 
-def score_one(api_key: str, limiter: RateLimiter, stop: list, speech: dict, ff_level: str) -> prompt.SpeechScore | None:
-    """Score one speech (up to 3 attempts). Returns None if it should be retried on a later run."""
+def score_one(api_key: str, limiter: RateLimiter, stop: list, speech: dict, ff_level: str, call=None):
+    """Score one speech (up to 3 attempts). Returns None if it should be retried on a later run.
+    `call(api_key, speech, ff_level)` defaults to the v10 scorer; score_subindex.py passes its own."""
+    call = call or call_openai
     for _ in range(3):
         if stop:
             return None
         limiter.acquire()
         try:
-            return call_openai(api_key, speech, ff_level)
+            return call(api_key, speech, ff_level)
         except (ValueError, TypeError) as e:   # empty, malformed, truncated or refused output
             print(f"  {speech['id']}: bad response ({str(e)[:120]}), retrying")
         except requests.RequestException as e:   # network error or timeout

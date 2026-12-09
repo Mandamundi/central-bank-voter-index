@@ -1,0 +1,235 @@
+Texts with both runs: 139 of 139
+
+== 1. Repeatability (run 1 vs run 2)
+axis              addressed agrees  kappa both addr.   exact  within 1 mean |diff|
+inflation         137/139 ( 99%)   0.97         76     75%       95%        0.30
+labor             136/139 ( 98%)   0.96         73     84%      100%        0.16
+restrictiveness   136/139 ( 98%)   0.95         49     84%       96%        0.22
+balance_sheet     136/139 ( 98%)   0.93         23     91%       96%        0.17
+Quotes found verbatim: 863/902
+
+== 2. Coverage: share of texts where the axis is addressed (run 1)
+axis               all  v10 rel  v10 not  2008-14  2015-19  2020-21  2022-24  2025-26
+inflation          55%      93%      15%     55%      52%      33%      69%      62% 
+labor              54%      85%      21%     57%      52%      33%      69%      44% 
+restrictiveness    37%      69%       1%     39%      36%      17%      52%      25% 
+balance_sheet      17%      32%       1%     25%       8%      17%      14%      12% 
+(random-draw texts only, to avoid the window over-weighting:)
+  inflation        51% of 57
+  labor            53% of 57
+  restrictiveness  35% of 57
+  balance_sheet    18% of 57
+
+== 3. How much of each axis is the hard data (mean of the two runs; texts where addressed)
+inflation        vs core_pce   n= 78  corr +0.72  R² 0.52
+labor            vs u_gap      n= 76  corr +0.84  R² 0.71
+restrictiveness  vs real_rate  n= 52  corr +0.73  R² 0.53
+
+== 4. Distinctness from v10 (texts where v10 relevant and the axis addressed)
+inflation        n= 68  corr with v10 +0.58
+labor            n= 62  corr with v10 +0.61
+restrictiveness  n= 51  corr with v10 -0.05
+balance_sheet    n= 25  corr with v10 +0.74
+v10 ~ I + L + R  n=45  R² 0.54  weights I +0.29  L +0.76  R -0.52
+
+== 5. Illustrative implied neutral real rate: fit R = a + b·real_rate, solve R = 5 (pooled; small n)
+all      n= 52  slope +0.85 levels per pp  implied neutral real rate +1.13%
+2008-21  n= 32  slope +0.74 levels per pp  implied neutral real rate +2.33%
+2022-26  n= 20  slope +0.65 levels per pp  implied neutral real rate -0.20%
+
+== 6. Every text: run1/run2 per axis (- = not addressed)
+2008-07-28 Frederic S. Mishkin  v10  -  I  4/6 *  L  4/4    R  -/-    B  -/-    [random 2008]
+2008-09-04 Janet L. Yellen      v10  4  I  5/5    L  3/3    R  4/4    B  -/-    [window: GFC and QE1]
+2008-09-09 Ben Bernanke         v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: GFC and QE1]
+2008-10-02 James Bullard        v10  6  I  7/7    L  -/-    R  2/2    B  -/-    [window: GFC and QE1]
+2008-10-07 Gary H. Stern        v10  -  I  4/6 *  L  4/- *  R  -/-    B  -/-    [window: GFC and QE1]
+2008-10-13 Thomas M. Hoenig     v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2008]
+2008-10-17 James Bullard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: GFC and QE1]
+2008-10-20 Dennis P. Lockhart   v10  -  I  6/6    L  3/3    R  -/-    B  -/-    [window: GFC and QE1]
+2008-10-30 Janet L. Yellen      v10  5  I  4/4    L  3/- *  R  -/-    B  -/-    [window: GFC and QE1]
+2008-11-20 James Bullard        v10  0  I  -/-    L  -/-    R  -/-    B  -/-    [random 2008]
+2008-11-21 Charles Evans        v10  -  I  4/4    L  2/2    R  -/-    B  -/-    [window: GFC and QE1]
+2008-12-01 Ben Bernanke         v10  0  I  6/5    L  3/2    R  3/3    B  6/6    [window: GFC and QE1]
+2008-12-04 James Bullard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: GFC and QE1]
+2009-02-24 Ben Bernanke         v10  0  I  1/2    L  1/2    R  2/1    B  -/-    [random 2009]
+2009-05-05 Eric S. Rosengren    v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2009]
+2009-06-10 Jeffrey M Lacker     v10  7  I  6/5    L  1/2    R  2/2    B  7/7    [random 2009]
+2010-02-18 James Bullard        v10  -  I  6/7    L  2/2    R  -/-    B  -/-    [random 2010]
+2010-07-29 Richard W. Fisher    v10  6  I  5/5    L  3/3    R  -/-    B  7/6    [random 2010]
+2010-08-02 Ben Bernanke         v10  -  I  2/2    L  2/2    R  -/-    B  -/-    [window: QE2 debate, low inflation]
+2010-09-02 Ben Bernanke         v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: QE2 debate, low inflation]
+2010-09-08 Narayana Rao Kocherl v10  5  I  4/4    L  2/2    R  2/1    B  5/5    [window: QE2 debate, low inflation]
+2010-09-30 Ben Bernanke         v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: QE2 debate, low inflation]
+2010-10-01 Charles Evans        v10  2  I  2/2    L  2/2    R  3/3    B  -/-    [window: QE2 debate, low inflation]
+2010-10-01 Richard W. Fisher    v10  5  I  4/4    L  3/3    R  2/2    B  5/5    [random 2010]
+2010-10-16 Eric S. Rosengren    v10  3  I  2/2    L  2/2    R  -/-    B  -/-    [window: QE2 debate, low inflation]
+2010-10-16 Charles Evans        v10  0  I  2/2    L  2/2    R  -/-    B  3/- *  [window: QE2 debate, low inflation]
+2010-10-25 James Bullard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: QE2 debate, low inflation]
+2010-11-08 Richard W. Fisher    v10  7  I  2/2    L  3/3    R  3/3    B  7/7    [window: QE2 debate, low inflation]
+2010-11-16 Dennis P. Lockhart   v10  6  I  4/4    L  3/3    R  2/2    B  5/5    [window: QE2 debate, low inflation]
+2011-01-07 Charles Evans        v10  5  I  1/1    L  2/2    R  3/2    B  5/5    [random 2011]
+2011-02-15 Sandra Pianalto      v10  -  I  -/-    L  2/2    R  -/-    B  -/-    [random 2011]
+2011-05-20 William C. Dudley    v10  -  I  5/5    L  2/2    R  -/-    B  -/-    [random 2011]
+2012-09-20 Eric S. Rosengren    v10  5  I  3/2    L  2/2    R  1/1    B  2/5 *  [random 2012]
+2012-12-17 Jeremy C. Stein      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2012]
+2012-12-18 Richard W. Fisher    v10  5  I  -/-    L  -/3 *  R  2/2    B  -/-    [random 2012]
+2013-04-04 Ben S. Bernanke      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2013]
+2013-05-03 Jeffrey Malcolm Lack v10  8  I  4/4    L  4/3    R  0/0    B  8/8    [window: taper debate]
+2013-05-16 Sarah Bloom Raskin   v10  5  I  4/4    L  2/2    R  1/1    B  5/5    [window: taper debate]
+2013-05-18 Ben Bernanke         v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: taper debate]
+2013-05-31 Sandra Pianalto      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: taper debate]
+2013-05-31 Christine Maureen Cu v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: taper debate]
+2013-06-24 Dudley               v10  4  I  -/3 *  L  4/3    R  6/3 *  B  -/-    [window: taper debate]
+2013-06-26 Jeffrey Malcolm Lack v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: taper debate]
+2013-08-22 Richard W. Fisher    v10  -  I  -/-    L  -/-    R  1/1    B  -/-    [random 2013]
+2013-09-01 Thomas M. Hoenig     v10  6  I  4/- *  L  -/-    R  1/1    B  -/-    [window: taper debate]
+2013-09-27 Eric S. Rosengren    v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: taper debate]
+2013-09-27 Charles Evans        v10  5  I  3/2    L  2/2    R  2/2    B  -/-    [window: taper debate]
+2013-11-21 Jerome H. Powell     v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2013]
+2014-02-28 Charles Evans        v10  3  I  3/3    L  3/3    R  -/-    B  3/3    [random 2014]
+2014-07-02 Janet L. Yellen      v10  5  I  -/-    L  -/-    R  2/2    B  -/-    [random 2014]
+2014-10-16 Dennis P. Lockhart   v10  -  I  -/-    L  3/3    R  -/-    B  -/-    [random 2014]
+2015-05-28 John C. Williams     v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2015]
+2015-10-22 Thomas M. Hoenig     v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2015]
+2015-12-03 Stanley Fischer      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2015]
+2016-02-12 William C. Dudley    v10  5  I  4/3    L  4/4    R  2/2    B  -/-    [random 2016]
+2016-07-31 William C. Dudley    v10  7  I  4/4    L  5/5    R  3/3    B  -/-    [random 2016]
+2016-09-06 John C. Williams     v10  8  I  5/5    L  6/6    R  3/3    B  -/-    [random 2016]
+2017-02-09 James Bullard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2017]
+2017-09-26 Raphael W. Bostic    v10  6  I  4/3    L  4/4    R  5/5    B  -/-    [random 2017]
+2017-12-07 William C. Dudley    v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2017]
+2018-01-05 Loretta Jean Mester  v10  -  I  4/5    L  6/6    R  -/-    B  -/-    [random 2018]
+2018-01-26 James Bullard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2018]
+2018-09-12 Lael Brainard        v10  8  I  5/5    L  6/6    R  4/3    B  -/-    [random 2018]
+2019-01-10 Charles Evans        v10  6  I  5/5    L  8/7    R  4/4    B  -/-    [random 2019]
+2019-01-10 Richard H. Clarida   v10  4  I  4/4    L  5/5    R  5/5    B  5/5    [random 2019]
+2019-03-27 Esther L. George     v10  5  I  4/4    L  6/6    R  -/-    B  -/5 *  [random 2019]
+2019-06-03 James Bullard        v10  2  I  3/3    L  -/-    R  6/6    B  -/-    [window: insurance cuts, end of runoff]
+2019-06-21 Eric S. Rosengren    v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: insurance cuts, end of runoff]
+2019-06-22 James Bullard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: insurance cuts, end of runoff]
+2019-07-08 James Bullard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: insurance cuts, end of runoff]
+2019-07-11 Raphael W. Bostic    v10  5  I  5/5    L  5/5    R  -/-    B  -/-    [window: insurance cuts, end of runoff]
+2019-10-01 Charles Evans        v10  5  I  4/4    L  6/6    R  3/2    B  -/-    [window: insurance cuts, end of runoff]
+2019-10-02 Thomas I. Barkin     v10  -  I  -/-    L  6/6    R  -/-    B  -/-    [window: insurance cuts, end of runoff]
+2019-10-10 Robert S. Kaplan     v10  4  I  5/5    L  7/6    R  -/-    B  5/5    [window: insurance cuts, end of runoff]
+2019-10-13 Neel Kashkari        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: insurance cuts, end of runoff]
+2019-10-24 James Bullard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: insurance cuts, end of runoff]
+2020-07-13 John C. Williams     v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2020]
+2020-09-23 Loretta Jean Mester  v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2020]
+2020-11-09 Lael Brainard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2020]
+2021-02-16 Michelle W. Bowman   v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2021]
+2021-05-11 Lael Brainard        v10  4  I  4/6 *  L  2/2    R  -/-    B  -/-    [window: transitory debate]
+2021-05-13 Christopher Waller   v10  5  I  7/6    L  3/3    R  1/1    B  -/-    [window: transitory debate]
+2021-05-24 Lael Brainard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: transitory debate]
+2021-06-01 Lael Brainard        v10  4  I  4/4    L  2/2    R  -/-    B  -/-    [window: transitory debate]
+2021-06-07 Janet L. Yellen      v10  -  I  -/-    L  3/4    R  -/-    B  -/-    [window: transitory debate]
+2021-06-23 Janet L. Yellen      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: transitory debate]
+2021-08-11 Esther L. George     v10  8  I  6/6    L  4/4    R  0/2 *  B  8/8    [window: transitory debate]
+2021-09-09 Williams             v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: transitory debate]
+2021-09-10 Loretta Jean Mester  v10  6  I  7/7    L  -/-    R  3/- *  B  -/-    [window: transitory debate]
+2021-10-12 Richard H. Clarida   v10  8  I  5/5    L  4/4    R  -/-    B  7/7    [window: transitory debate]
+2021-10-12 Janet L. Yellen      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2021]
+2021-10-14 Janet L. Yellen      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: transitory debate]
+2021-10-14 Lorie K. Logan       v10  -  I  -/-    L  -/-    R  -/-    B  5/5    [random 2021]
+2021-11-03 Janet L. Yellen      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: transitory debate]
+2022-04-01 Charles Evans        v10  8  I  7/6    L  7/7    R  3/3    B  -/8 *  [window: hiking from zero, tight labor]
+2022-04-05 Lael Brainard        v10  9  I  7/7    L  6/6    R  3/3    B  8/8    [window: hiking from zero, tight labor]
+2022-04-14 Patrick T. Harker    v10  8  I  7/6    L  7/7    R  2/2    B  8/8    [window: hiking from zero, tight labor]
+2022-05-06 Mary C. Daly         v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: hiking from zero, tight labor]
+2022-05-17 Charles Evans        v10  8  I  7/7    L  7/7    R  2/2    B  8/8    [window: hiking from zero, tight labor]
+2022-05-18 Patrick T. Harker    v10  9  I  7/7    L  7/7    R  3/- *  B  -/-    [window: hiking from zero, tight labor]
+2022-05-25 Lael Brainard        v10  8  I  7/6    L  -/-    R  -/-    B  -/-    [window: hiking from zero, tight labor]
+2022-06-21 Thomas I. Barkin     v10  8  I  6/6    L  7/7    R  4/4    B  -/-    [window: hiking from zero, tight labor]
+2022-06-22 Jerome H. Powell     v10  8  I  7/7    L  8/8    R  -/6 *  B  -/-    [window: hiking from zero, tight labor]
+2022-07-08 Lael Brainard        v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: hiking from zero, tight labor]
+2022-08-06 Michelle W. Bowman   v10  8  I  8/8    L  7/7    R  -/-    B  5/5    [random 2022]
+2022-08-26 Jerome H. Powell     v10  8  I  9/7 *  L  8/8    R  5/5    B  -/-    [random 2022]
+2022-11-30 Jerome H. Powell     v10  8  I  7/7    L  8/8    R  6/6    B  -/-    [random 2022]
+2023-02-14 Patrick T. Harker    v10  7  I  6/6    L  7/8    R  -/-    B  -/-    [random 2023]
+2023-06-29 Raphael W. Bostic    v10  5  I  6/6    L  6/6    R  7/7    B  -/-    [random 2023]
+2023-09-08 Michael S. Barr      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: sufficiently restrictive]
+2023-10-02 Loretta Jean Mester  v10  7  I  7/7    L  7/7    R  7/7    B  -/-    [window: sufficiently restrictive]
+2023-10-18 Christopher Waller   v10  7  I  7/7    L  7/7    R  7/7    B  -/-    [window: sufficiently restrictive]
+2023-11-07 Michelle W. Bowman   v10  7  I  7/7    L  5/5    R  7/7    B  -/-    [window: sufficiently restrictive]
+2023-11-09 Jerome H. Powell     v10  7  I  7/7    L  7/7    R  7/7    B  -/-    [window: sufficiently restrictive]
+2023-11-16 Michael S. Barr      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: sufficiently restrictive]
+2023-11-16 John C. Williams     v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2023]
+2023-11-17 Susan M. Collins     v10  -  I  -/-    L  6/7    R  -/-    B  -/-    [window: sufficiently restrictive]
+2023-11-28 Michael S. Barr      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: sufficiently restrictive]
+2023-12-01 Michael S. Barr      v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: sufficiently restrictive]
+2023-12-01 Jerome H. Powell     v10  5  I  6/6    L  6/5    R  8/7    B  -/-    [window: sufficiently restrictive]
+2024-04-18 Michelle W. Bowman   v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2024]
+2024-07-11 Lisa D. Cook         v10  -  I  5/5    L  5/5    R  -/-    B  -/-    [random 2024]
+2024-12-06 Beth M. Hammack      v10  3  I  6/7    L  5/5    R  6/6    B  -/-    [random 2024]
+2025-06-22 Mary C. Daly         v10  -  I  5/5    L  -/-    R  -/-    B  -/-    [random 2025]
+2025-07-22 Jerome H. Powell     v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2025]
+2025-09-23 Michelle W. Bowman   v10  2  I  4/4    L  4/4    R  6/6    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2025-10-07 Michelle W. Bowman   v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2025-10-15 Christopher Waller   v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2025-11-03 Lisa D. Cook         v10  5  I  7/6    L  5/4    R  6/6    B  5/5    [window: end of runoff, RMPs, balance-sheet debate]
+2025-11-17 Philip N. Jefferson  v10  3  I  6/6    L  4/4    R  6/6    B  5/5    [random 2025]
+2026-01-03 Paulson              v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2026]
+2026-03-30 Williams             v10  5  I  6/6    L  5/5    R  -/-    B  -/-    [random 2026]
+2026-05-21 Thomas I Barkin      v10  5  I  7/7    L  -/-    R  -/-    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2026-05-27 Austan Goolsbee      v10  7  I  -/-    L  -/-    R  -/-    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2026-09-01 Michael S. Barr      v10  7  I  7/7    L  5/5    R  -/-    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2026-09-21 Austan D. Goolsbee   v10  8  I  7/7    L  -/-    R  -/-    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2026-09-28 Lisa D. Cook         v10  6  I  7/7    L  5/5    R  -/-    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2026-10-01 Logan                v10  8  I  7/7    L  5/5    R  4/4    B  -/-    [window: end of runoff, RMPs, balance-sheet debate]
+2026-10-02 Lorie Logan          v10  -  I  -/-    L  -/-    R  -/-    B  -/-    [random 2026]
+
+== 7. Disagreements (addressed flips, or levels >1 apart): both summaries
+2008-07-28 Frederic S. Mishkin inflation: 4 vs 6
+   1: Inflation is expected to move close to 2 percent or below, with persistent slack posing some downside risk.
+   2: Inflation is currently above price-stability-consistent rates but is expected to moderate toward 2 percent, with some downside pressure from economic slack.
+2008-10-07 Gary H. Stern inflation: 4 vs 6
+   1: He expects inflation to diminish, with a risk of renewed increases if energy and other commodity prices resurge.
+   2: He expects inflation to diminish, while noting a risk from renewed increases in energy and other commodity prices; he does not specify how close it will be to 2 percent.
+2008-10-07 Gary H. Stern labor: 4 vs None
+   1: He expects employment to continue declining in the near term, indicating a softening labor market.
+   2: 
+2008-10-30 Janet L. Yellen labor: 3 vs None
+   1: She describes a deteriorating labor market with meaningful slack, though she does not characterize it as crisis-level.
+   2: 
+2010-10-16 Charles Evans balance_sheet: 3 vs None
+   1: His preferred additional accommodation could include more asset purchases, tilting toward a larger balance sheet than planned.
+   2: 
+2012-09-20 Eric S. Rosengren balance_sheet: 2 vs 5
+   1: He supports adding open-ended asset purchases to the existing balance-sheet plan.
+   2: He supports the announced open-ended purchase plan and does not call for a change beyond that plan.
+2012-12-18 Richard W. Fisher labor: None vs 3
+   1: 
+   2: He implies that employment remains below its desired level, with more job creation needed.
+2013-06-24 Dudley inflation: None vs 3
+   1: 
+   2: He judges that inflation has fallen short of the objective, but does not state its expected path over the next year.
+2013-06-24 Dudley restrictiveness: 6 vs 3
+   1: He judges policy as insufficiently accommodative for economic conditions, suggesting it is mildly restrictive relative to his sense of neutral.
+   2: He views policy as accommodative, but not accommodative enough for the state of the economy.
+2013-09-01 Thomas M. Hoenig inflation: 4 vs None
+   1: He judges inflation to be subdued, but gives no clear forecast for its path over the next year.
+   2: 
+2019-03-27 Esther L. George balance_sheet: None vs 5
+   1: 
+   2: She supports the FOMC’s decision to end the reduction of securities holdings by the end of September.
+2021-05-11 Lael Brainard inflation: 4 vs 6
+   1: She expects reopening-related inflation to be temporary and underlying inflation dynamics to remain subdued, with downside risks to reaching the goal.
+   2: She expects reopening-related inflation to rise temporarily, with underlying inflation dynamics subsequently returning toward their prior subdued pattern.
+2021-08-11 Esther L. George restrictiveness: 0 vs 2
+   1: She judges current policy to be extraordinarily accommodative and says it should move toward more neutral settings.
+   2: She judges current policy to be accommodative and says it should move toward more neutral settings.
+2021-09-10 Loretta Jean Mester restrictiveness: 3 vs None
+   1: She describes the policy path as accommodative, though she does not directly compare the current stance with neutral.
+   2: 
+2022-04-01 Charles Evans balance_sheet: None vs 8
+   1: 
+   2: He supports the planned balance-sheet reduction as part of the shift toward removing accommodation.
+2022-05-18 Patrick T. Harker restrictiveness: 3 vs None
+   1: He describes monetary policy as accommodative, while noting that tightening has begun.
+   2: 
+2022-06-22 Jerome H. Powell restrictiveness: None vs 6
+   1: 
+   2: Policy actions have contributed to significantly tighter financial conditions that are expected to temper growth.
+2022-08-26 Jerome H. Powell inflation: 9 vs 7
+   1: He judges inflation to be well above goal and broadening, with a risk that inflation expectations become entrenched.
+   2: Inflation is well above target, and progress toward reducing it remains uncertain, with risks of persistence.

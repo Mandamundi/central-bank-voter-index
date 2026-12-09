@@ -1,0 +1,8 @@
+278 requests to send (0 already done)
+  40/278
+  80/278
+  120/278
+  160/278
+  200/278
+  240/278
+Token use over 278 responses: input 1,526,886 (plain 962,268, cache reads 560,556, cache writes 4,062); output 199,273 (of which reasoning 140,459).

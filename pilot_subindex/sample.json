@@ -1,0 +1,1253 @@
+[
+ {
+  "id": "a46e5d1dbad1",
+  "date": "2008-09-04",
+  "speaker": "Janet L. Yellen",
+  "title": "The U.S. Economic Situation and the Challenges for Monetary Policy",
+  "why": "window: GFC and QE1",
+  "v10_relevant": true,
+  "v10_level": 4
+ },
+ {
+  "id": "de1e02588423",
+  "date": "2008-09-09",
+  "speaker": "Ben Bernanke",
+  "title": "Remarks on Historically Black Colleges and Universities",
+  "why": "window: GFC and QE1",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "af64035f9f87",
+  "date": "2008-10-02",
+  "speaker": "James Bullard",
+  "title": "Systemic Risk and the Macroeconomy: An Attempt at Perspective",
+  "why": "window: GFC and QE1",
+  "v10_relevant": true,
+  "v10_level": 6
+ },
+ {
+  "id": "b31b90c55fac",
+  "date": "2008-10-07",
+  "speaker": "Gary H. Stern",
+  "title": "Repercussions from the Financial Shock",
+  "why": "window: GFC and QE1",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "53187ce251d0",
+  "date": "2008-10-17",
+  "speaker": "James Bullard",
+  "title": "President's Welcome",
+  "why": "window: GFC and QE1",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "8a197db33248",
+  "date": "2008-10-20",
+  "speaker": "Dennis P. Lockhart",
+  "title": "Atlanta's Fate in the Current Financial Crisis",
+  "why": "window: GFC and QE1",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "4bc38823a5b3",
+  "date": "2008-10-30",
+  "speaker": "Janet L. Yellen",
+  "title": "The Mortgage Meltdown, Financial Markets, and the Economy",
+  "why": "window: GFC and QE1",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "24bdf6e03fd5",
+  "date": "2008-11-21",
+  "speaker": "Charles Evans",
+  "title": "Discussion on the Current Economy",
+  "why": "window: GFC and QE1",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "5a41f440a409",
+  "date": "2008-12-01",
+  "speaker": "Ben Bernanke",
+  "title": "Federal Reserve Policies in the Financial Crisis",
+  "why": "window: GFC and QE1",
+  "v10_relevant": true,
+  "v10_level": 0
+ },
+ {
+  "id": "1443fe76e232",
+  "date": "2008-12-04",
+  "speaker": "James Bullard",
+  "title": "Remarks on the U.S. Economy",
+  "why": "window: GFC and QE1",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "3c5b72d8ab40",
+  "date": "2010-08-02",
+  "speaker": "Ben Bernanke",
+  "title": "Challenges for the Economy and State Governments",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "6c57ae305017",
+  "date": "2010-09-02",
+  "speaker": "Ben Bernanke",
+  "title": "Causes of the Recent Financial and Economic Crisis",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "0a245a820090",
+  "date": "2010-09-08",
+  "speaker": "Narayana Rao Kocherlakota",
+  "title": "Back Inside the FOMC",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "02469b943ea2",
+  "date": "2010-09-30",
+  "speaker": "Ben Bernanke",
+  "title": "Regulatory Reform Implementation",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "f1bb71575c72",
+  "date": "2010-10-01",
+  "speaker": "Charles Evans",
+  "title": "A Perspective on the Future of U.S. Monetary Policy",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": true,
+  "v10_level": 2
+ },
+ {
+  "id": "48aa993d1125",
+  "date": "2010-10-16",
+  "speaker": "Eric S. Rosengren",
+  "title": "Revisiting Monetary Policy in a Low Inflation Environment",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": true,
+  "v10_level": 3
+ },
+ {
+  "id": "2460ee1f290c",
+  "date": "2010-10-16",
+  "speaker": "Charles Evans",
+  "title": "Monetary Policy in a Low-Inflation Environment: Developing a State-Contingent Price-Level Target",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": true,
+  "v10_level": 0
+ },
+ {
+  "id": "86e73cbbe526",
+  "date": "2010-10-25",
+  "speaker": "James Bullard",
+  "title": "Opening Remarks",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "4acba3e089bc",
+  "date": "2010-11-08",
+  "speaker": "Richard W. Fisher",
+  "title": "Recent Decisions of the Federal Open Market Committee: A Bridge too Fiscal Sanity? (Acknowledging Henry B. Gonzalez and Winston Churchill)",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "48810e2432b6",
+  "date": "2010-11-16",
+  "speaker": "Dennis P. Lockhart",
+  "title": "Toward a Faster Recovery and Reduced Risk of Deflation",
+  "why": "window: QE2 debate, low inflation",
+  "v10_relevant": true,
+  "v10_level": 6
+ },
+ {
+  "id": "543dcbbf9ce8",
+  "date": "2013-05-03",
+  "speaker": "Jeffrey Malcolm Lacker",
+  "title": "Economic Outlook, May 2013",
+  "why": "window: taper debate",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "2f8baa2a22cd",
+  "date": "2013-05-16",
+  "speaker": "Sarah Bloom Raskin",
+  "title": "Prospects for a Stronger Recovery",
+  "why": "window: taper debate",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "05ef7281b147",
+  "date": "2013-05-18",
+  "speaker": "Ben Bernanke",
+  "title": "Economic Prospects for the Long Run",
+  "why": "window: taper debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "1b6e1a0e801a",
+  "date": "2013-05-31",
+  "speaker": "Sandra Pianalto",
+  "title": "Financial Stability: Lessons from Monetary Policy",
+  "why": "window: taper debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "fc91b2683b4c",
+  "date": "2013-05-31",
+  "speaker": "Christine Maureen Cumming",
+  "title": "Lessons from Crisis Management",
+  "why": "window: taper debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "14d621106ec2",
+  "date": "2013-06-24",
+  "speaker": "Dudley",
+  "title": "Why Financial Stability is a Necessary Prerequisite for an Effective Monetary Policy",
+  "why": "window: taper debate",
+  "v10_relevant": true,
+  "v10_level": 4
+ },
+ {
+  "id": "7c7c00a81b8f",
+  "date": "2013-06-26",
+  "speaker": "Jeffrey Malcolm Lacker",
+  "title": "Statement before the Committee on Financial Services, U.S. House of Representatives",
+  "why": "window: taper debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "693fcb8f8310",
+  "date": "2013-09-01",
+  "speaker": "Thomas M. Hoenig",
+  "title": "Lehman Brothers: Looking Five Years Back and Ten Years Ahead",
+  "why": "window: taper debate",
+  "v10_relevant": true,
+  "v10_level": 6
+ },
+ {
+  "id": "f44f5b8add10",
+  "date": "2013-09-27",
+  "speaker": "Eric S. Rosengren",
+  "title": "Money Market Mutual Funds and Stable Funding",
+  "why": "window: taper debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "d1ed0a48def3",
+  "date": "2013-09-27",
+  "speaker": "Charles Evans",
+  "title": "U.S. Monetary Policy: Assessing Strategy and Effectiveness",
+  "why": "window: taper debate",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "dd180df48936",
+  "date": "2019-06-03",
+  "speaker": "James Bullard",
+  "title": "Remarks on the Current Stance of U.S. Monetary Policy",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": true,
+  "v10_level": 2
+ },
+ {
+  "id": "0f85e094cc50",
+  "date": "2019-06-21",
+  "speaker": "Eric S. Rosengren",
+  "title": "The Macroprudential Implications of the 1990s Japanese Financial Crisis",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "ac691f6040dc",
+  "date": "2019-06-22",
+  "speaker": "James Bullard",
+  "title": "Classic Policy Benchmarks for Heterogeneous-Agent Economies",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "d047effaeca9",
+  "date": "2019-07-08",
+  "speaker": "James Bullard",
+  "title": "Classic Policy Benchmarks for Heterogeneous-Agent Economies",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "c76b2d9e607a",
+  "date": "2019-07-11",
+  "speaker": "Raphael W. Bostic",
+  "title": "Ruminations on Inflation",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "eb8a741aa0fb",
+  "date": "2019-10-01",
+  "speaker": "Charles Evans",
+  "title": "On Mid-Cycle Adjustments",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "4d2fb9d1c985",
+  "date": "2019-10-02",
+  "speaker": "Thomas I. Barkin",
+  "title": "Moving the Needle in Smaller Towns",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "2e7ed9bf6455",
+  "date": "2019-10-10",
+  "speaker": "Robert S. Kaplan",
+  "title": "Economic Conditions and the Key Structural Drivers Impacting the Economic Outlook",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": true,
+  "v10_level": 4
+ },
+ {
+  "id": "ead0339671d9",
+  "date": "2019-10-13",
+  "speaker": "Neel Kashkari",
+  "title": "Star Tribune Op Ed: Educational disparities still plague Minnesota students",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "6eb569ba90fb",
+  "date": "2019-10-24",
+  "speaker": "James Bullard",
+  "title": "Classic Policy Benchmarks for Economies with Substantial Inequality",
+  "why": "window: insurance cuts, end of runoff",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "230d9b3a7463",
+  "date": "2021-05-11",
+  "speaker": "Lael Brainard",
+  "title": "Patience and Progress as the Economy Reopens and Recovers",
+  "why": "window: transitory debate",
+  "v10_relevant": true,
+  "v10_level": 4
+ },
+ {
+  "id": "52f93b25a361",
+  "date": "2021-05-13",
+  "speaker": "Christopher Waller",
+  "title": "The Economic Outlook and Monetary Policy",
+  "why": "window: transitory debate",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "0069443c5d43",
+  "date": "2021-05-24",
+  "speaker": "Lael Brainard",
+  "title": "Private Money and Central Bank Money as Payments Go Digital: An Update on CBDCs",
+  "why": "window: transitory debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "a0aa84a1ffb1",
+  "date": "2021-06-01",
+  "speaker": "Lael Brainard",
+  "title": "Remaining Steady as the Economy Reopens",
+  "why": "window: transitory debate",
+  "v10_relevant": true,
+  "v10_level": 4
+ },
+ {
+  "id": "e385561c9580",
+  "date": "2021-06-07",
+  "speaker": "Janet L. Yellen",
+  "title": "Remarks by Secretary of the Treasury Janet L. Yellen at the SelectUSA Investment Summit",
+  "why": "window: transitory debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "8fe0cd587dec",
+  "date": "2021-06-23",
+  "speaker": "Janet L. Yellen",
+  "title": "Testimony of Secretary of the Treasury Janet L. Yellen, Before the Subcommittee on Financial Services and General Government Committee on Appropriations, United States Senate",
+  "why": "window: transitory debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "64cf00636117",
+  "date": "2021-08-11",
+  "speaker": "Esther L. George",
+  "title": "Is the Economy Tight or Slack?",
+  "why": "window: transitory debate",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "1444cd0ffbb4",
+  "date": "2021-09-09",
+  "speaker": "Williams",
+  "title": "Opening Remarks",
+  "why": "window: transitory debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "a2a2d19e2368",
+  "date": "2021-09-10",
+  "speaker": "Loretta Jean Mester",
+  "title": "The Federal Reserve's Revised Monetary Policy Strategy and Its First Year of Practice",
+  "why": "window: transitory debate",
+  "v10_relevant": true,
+  "v10_level": 6
+ },
+ {
+  "id": "4a0e9a6d9102",
+  "date": "2021-10-12",
+  "speaker": "Richard H. Clarida",
+  "title": "U.S. Economic Outlook and Monetary Policy",
+  "why": "window: transitory debate",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "55f2bf364d40",
+  "date": "2021-10-14",
+  "speaker": "Janet L. Yellen",
+  "title": "Remarks by Secretary of the Treasury Janet L. Yellen at the World Bank's Making Climate Action Count: Turning Action Into Reality",
+  "why": "window: transitory debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "0ec66478822e",
+  "date": "2021-11-03",
+  "speaker": "Janet L. Yellen",
+  "title": "Keynote Remarks by Secretary of the Treasury Janet L. Yellen at COP26 in Glasgow, Scotland at the Finance Day Opening Event",
+  "why": "window: transitory debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "b79a0b5c68fb",
+  "date": "2022-04-01",
+  "speaker": "Charles Evans",
+  "title": "Why It's Time to Adjust Monetary Policy",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "c521150eecf1",
+  "date": "2022-04-05",
+  "speaker": "Lael Brainard",
+  "title": "Variation in the Inflation Experiences of Households",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": true,
+  "v10_level": 9
+ },
+ {
+  "id": "3cb74c23a6f1",
+  "date": "2022-04-14",
+  "speaker": "Patrick T. Harker",
+  "title": "The Economy and the Job Market: Where We're Going, Where We've Been",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "1e9fd31e2dd0",
+  "date": "2022-05-06",
+  "speaker": "Mary C. Daly",
+  "title": "What Will Your Letter Say?",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "babe80957837",
+  "date": "2022-05-17",
+  "speaker": "Charles Evans",
+  "title": "Inflation Dynamics and the Monetary Policy Response",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "344f76939df0",
+  "date": "2022-05-18",
+  "speaker": "Patrick T. Harker",
+  "title": "Economic Outlook: The More Things Change",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": true,
+  "v10_level": 9
+ },
+ {
+  "id": "868af322e04b",
+  "date": "2022-05-25",
+  "speaker": "Lael Brainard",
+  "title": "Commencement Remarks",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "ed7a4ce15a4c",
+  "date": "2022-06-21",
+  "speaker": "Thomas I. Barkin",
+  "title": "The Recession Question",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "271485decedc",
+  "date": "2022-06-22",
+  "speaker": "Jerome H. Powell",
+  "title": "Statement before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "16b59961e9f8",
+  "date": "2022-07-08",
+  "speaker": "Lael Brainard",
+  "title": "Crypto-Assets and Decentralized Finance through a Financial Stability Lens",
+  "why": "window: hiking from zero, tight labor",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "7fb6a9e54def",
+  "date": "2023-09-08",
+  "speaker": "Michael S. Barr",
+  "title": "The Federal Reserve's Role in Supporting Responsible Innovation",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "8362eb5bc4fa",
+  "date": "2023-10-02",
+  "speaker": "Loretta Jean Mester",
+  "title": "A Timely Journey Back to Price Stability: Are We There Yet? No. Will We Get There? Yes.",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "6716f4e89bf2",
+  "date": "2023-10-18",
+  "speaker": "Christopher Waller",
+  "title": "Something's Got to Give",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "cc64b43370f3",
+  "date": "2023-11-07",
+  "speaker": "Michelle W. Bowman",
+  "title": "Remarks on the Economy and Bank Supervision and Regulation at the 2023 Ohio Bankers League \"Main Event,\" Columbus, Ohio",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "1356a510a27a",
+  "date": "2023-11-09",
+  "speaker": "Jerome H. Powell",
+  "title": "Opening Remarks at \"Monetary Policy Challenges in a Global Economy,\" a policy panel at the 24th Jacques Polak Annual Research Conference, hosted by the International Monetary Fund, Washington, D.C.",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "016712820755",
+  "date": "2023-11-16",
+  "speaker": "Michael S. Barr",
+  "title": "The 2023 U.S. Treasury Market Conference At the Federal Reserve Bank of New York",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "d4e6a5b7dfe2",
+  "date": "2023-11-17",
+  "speaker": "Susan M. Collins",
+  "title": "Full Employment: A Broad-Based, Inclusive Goal",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "6e1a2497b214",
+  "date": "2023-11-28",
+  "speaker": "Michael S. Barr",
+  "title": "Serving Indian Country with the Modernized Community Reinvestment Act",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "3ab6b157b496",
+  "date": "2023-12-01",
+  "speaker": "Michael S. Barr",
+  "title": "The Importance of Effective Liquidity Risk Management",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "bb7fb88bf962",
+  "date": "2023-12-01",
+  "speaker": "Jerome H. Powell",
+  "title": "Opening Remarks",
+  "why": "window: sufficiently restrictive",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "abc00edbf4e4",
+  "date": "2025-09-23",
+  "speaker": "Michelle W. Bowman",
+  "title": "Views on the Economy and Monetary Policy",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": true,
+  "v10_level": 2
+ },
+ {
+  "id": "c68e8776335b",
+  "date": "2025-10-07",
+  "speaker": "Michelle W. Bowman",
+  "title": "Welcome Remarks at 2025 Community Banking Research Conference, St. Louis",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "42454e19c09d",
+  "date": "2025-10-15",
+  "speaker": "Christopher Waller",
+  "title": "Innovation at the Speed of AI",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "9524b8898687",
+  "date": "2025-11-03",
+  "speaker": "Lisa D. Cook",
+  "title": "The Economic Outlook and Monetary Policy",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "8ffcd063b198",
+  "date": "2026-05-21",
+  "speaker": "Thomas I Barkin",
+  "title": "Navigating Supply Shocks",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "32de5db8cac7",
+  "date": "2026-05-27",
+  "speaker": "Austan Goolsbee",
+  "title": "Bank of Japan Institute for Monetary and Economic Studies Conference 2026",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "ce4f37a1b434",
+  "date": "2026-09-01",
+  "speaker": "Michael S. Barr",
+  "title": "Unlocking Opportunities for Workers and Entrepreneurs with a Criminal Record",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "716eba18576e",
+  "date": "2026-09-21",
+  "speaker": "Austan D. Goolsbee",
+  "title": "OMFIF Event: Monetary Policy in an Uncertain World",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "4973dc204496",
+  "date": "2026-09-28",
+  "speaker": "Lisa D. Cook",
+  "title": "An Update on AI and the Economy",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": true,
+  "v10_level": 6
+ },
+ {
+  "id": "fdb44f401f4b",
+  "date": "2026-10-01",
+  "speaker": "Logan",
+  "title": "Opening remarks for moderated conversation at Voices of the Eleventh District",
+  "why": "window: end of runoff, RMPs, balance-sheet debate",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "d6e1f0d41067",
+  "date": "2008-10-13",
+  "speaker": "Thomas M. Hoenig",
+  "title": "The Financial Crisis and the Regulatory Environment",
+  "why": "random 2008",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "02d8e1a3aa16",
+  "date": "2008-11-20",
+  "speaker": "James Bullard",
+  "title": "Three Funerals and a Wedding",
+  "why": "random 2008",
+  "v10_relevant": true,
+  "v10_level": 0
+ },
+ {
+  "id": "d94ca9ec73bc",
+  "date": "2008-07-28",
+  "speaker": "Frederic S. Mishkin",
+  "title": "Whither Federal Reserve Communications",
+  "why": "random 2008",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "5c2640975d4b",
+  "date": "2009-02-24",
+  "speaker": "Ben Bernanke",
+  "title": "Semiannual Monetary Policy Report to the Congress",
+  "why": "random 2009",
+  "v10_relevant": true,
+  "v10_level": 0
+ },
+ {
+  "id": "d934b39b1b08",
+  "date": "2009-06-10",
+  "speaker": "Jeffrey M Lacker",
+  "title": "The Economic Outlook",
+  "why": "random 2009",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "5392cd623684",
+  "date": "2009-05-05",
+  "speaker": "Eric S. Rosengren",
+  "title": "Challenges in Resolving Systemically Important Financial Institutions",
+  "why": "random 2009",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "d6a6ccd2c1c1",
+  "date": "2010-07-29",
+  "speaker": "Richard W. Fisher",
+  "title": "Random Refereeing: How Uncertainty Hinders Economic Growth (With Reference to Lucky Puppies, Pepper... and Salt, Lawrence Summers and Thomas Jefferson)",
+  "why": "random 2010",
+  "v10_relevant": true,
+  "v10_level": 6
+ },
+ {
+  "id": "d7091f78d94b",
+  "date": "2010-10-01",
+  "speaker": "Richard W. Fisher",
+  "title": "Observations on the U.S. Economy: Need the Fed Do More? (With Reference to Elvis Costello, Clarence Day, Narayana Kocherlakota and Bernard Baruch)",
+  "why": "random 2010",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "2ffebd04afbd",
+  "date": "2010-02-18",
+  "speaker": "James Bullard",
+  "title": "The U.S. Economy: A Report from Main Street",
+  "why": "random 2010",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "9b113f0163c7",
+  "date": "2011-02-15",
+  "speaker": "Sandra Pianalto",
+  "title": "The Keys to Regional Growth",
+  "why": "random 2011",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "ec09199908b5",
+  "date": "2011-01-07",
+  "speaker": "Charles Evans",
+  "title": "Thoughts on the Future Course of Monetary Policy",
+  "why": "random 2011",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "a17590a8c3d7",
+  "date": "2011-05-20",
+  "speaker": "William C. Dudley",
+  "title": "The Road to Recovery: Hudson Valley",
+  "why": "random 2011",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "aed118cba047",
+  "date": "2012-12-18",
+  "speaker": "Richard W. Fisher",
+  "title": "Excerpts from Richard Fisher's Remarks before the Gainesville Area Chamber of Commerce",
+  "why": "random 2012",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "bd979e49e07f",
+  "date": "2012-12-17",
+  "speaker": "Jeremy C. Stein",
+  "title": "Dollar Funding and Global Banks",
+  "why": "random 2012",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "9fd668ac7ed6",
+  "date": "2012-09-20",
+  "speaker": "Eric S. Rosengren",
+  "title": "Acting to Avoid a \"Great Stagnation\"",
+  "why": "random 2012",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "f867106a4a48",
+  "date": "2013-04-04",
+  "speaker": "Ben S. Bernanke",
+  "title": "Financial and Economic Education",
+  "why": "random 2013",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "0be51a0f8775",
+  "date": "2013-11-21",
+  "speaker": "Jerome H. Powell",
+  "title": "OTC Market Infrastructure Reform: Opportunities and Challenges",
+  "why": "random 2013",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "17d0199c7969",
+  "date": "2013-08-22",
+  "speaker": "Richard W. Fisher",
+  "title": "Placing Manufacturing in Context (With Reference to Frank Sinatra, Joseph Schumpeter, Ernie Preeg, George Mitchell, Tom Stemberg, a Feckless Congress and...Secretariat)",
+  "why": "random 2013",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "53fe2c213472",
+  "date": "2014-02-28",
+  "speaker": "Charles Evans",
+  "title": "Like It or Not, 90 Percent of a 'Successful Fed Communications' Strategy Comes from Simply Pursuing a Goal-oriented Monetary Policy Strategy",
+  "why": "random 2014",
+  "v10_relevant": true,
+  "v10_level": 3
+ },
+ {
+  "id": "a4b244016145",
+  "date": "2014-07-02",
+  "speaker": "Janet L. Yellen",
+  "title": "Monetary Policy and Financial Stability",
+  "why": "random 2014",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "7c95ff8b7a46",
+  "date": "2014-10-16",
+  "speaker": "Dennis P. Lockhart",
+  "title": "Strategic Workforce Development: Training for Employability",
+  "why": "random 2014",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "b7f0c6e64d46",
+  "date": "2015-05-28",
+  "speaker": "John C. Williams",
+  "title": "Macroprudential Policy in a Microprudential World",
+  "why": "random 2015",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "b5f31c73224f",
+  "date": "2015-12-03",
+  "speaker": "Stanley Fischer",
+  "title": "Financial Stability and Shadow Banks: What We Don't Know Could Hurt Us",
+  "why": "random 2015",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "f7d40d0d0144",
+  "date": "2015-10-22",
+  "speaker": "Thomas M. Hoenig",
+  "title": "Statement on the Final Rule to Establish Margin and Capital Requirements for Covered Swap Entities",
+  "why": "random 2015",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "a4eb0776c577",
+  "date": "2016-02-12",
+  "speaker": "William C. Dudley",
+  "title": "Remarks at the New York Fed's Economic Press Briefing on the Household Debt and Credit Report, Federal Reserve Bank of New York, New York City",
+  "why": "random 2016",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "a47252702a01",
+  "date": "2016-07-31",
+  "speaker": "William C. Dudley",
+  "title": "The U.S. Economic Outlook and the Implications for Monetary Policy",
+  "why": "random 2016",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "40e4f45f4ace",
+  "date": "2016-09-06",
+  "speaker": "John C. Williams",
+  "title": "Whither Inflation Targeting?",
+  "why": "random 2016",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "b96440853442",
+  "date": "2017-09-26",
+  "speaker": "Raphael W. Bostic",
+  "title": "Economic Conditions, Policy, and the Future",
+  "why": "random 2017",
+  "v10_relevant": true,
+  "v10_level": 6
+ },
+ {
+  "id": "7d1c840dfda5",
+  "date": "2017-02-09",
+  "speaker": "James Bullard",
+  "title": "The 2017 Outlook for U.S. Monetary Policy",
+  "why": "random 2017",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "bbe6dd0db319",
+  "date": "2017-12-07",
+  "speaker": "William C. Dudley",
+  "title": "Opening Remarks on Higher Education: Financing, Costs, and Returns",
+  "why": "random 2017",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "263125e5d605",
+  "date": "2018-01-05",
+  "speaker": "Loretta Jean Mester",
+  "title": "Monetary Policy Frameworks",
+  "why": "random 2018",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "e987dbcbdea9",
+  "date": "2018-01-26",
+  "speaker": "James Bullard",
+  "title": "Does a Low-Interest-Rate Regime Harm Savers?",
+  "why": "random 2018",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "328c85fcc767",
+  "date": "2018-09-12",
+  "speaker": "Lael Brainard",
+  "title": "What Do We Mean by Neutral and What Role Does It Play in Monetary Policy?",
+  "why": "random 2018",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "0de348a67da3",
+  "date": "2019-03-27",
+  "speaker": "Esther L. George",
+  "title": "The Economic Outlook, Monetary Policy and the Federal Open Market Committee's Inflation Objective",
+  "why": "random 2019",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "ea2090a05f82",
+  "date": "2019-01-10",
+  "speaker": "Charles Evans",
+  "title": "Monetary Policy: Assessing Crosscurrents",
+  "why": "random 2019",
+  "v10_relevant": true,
+  "v10_level": 6
+ },
+ {
+  "id": "0790ef7cef22",
+  "date": "2019-01-10",
+  "speaker": "Richard H. Clarida",
+  "title": "Monetary Policy Outlook for 2019",
+  "why": "random 2019",
+  "v10_relevant": true,
+  "v10_level": 4
+ },
+ {
+  "id": "01e96a34fdb9",
+  "date": "2020-09-23",
+  "speaker": "Loretta Jean Mester",
+  "title": "Payments and the Pandemic",
+  "why": "random 2020",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "e579fc60227b",
+  "date": "2020-11-09",
+  "speaker": "Lael Brainard",
+  "title": "Financial Stability Report",
+  "why": "random 2020",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "94d58c09cd4b",
+  "date": "2020-07-13",
+  "speaker": "John C. Williams",
+  "title": "537 Days: Time Is Still Ticking",
+  "why": "random 2020",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "f4d9a85ec5c2",
+  "date": "2021-10-14",
+  "speaker": "Lorie K. Logan",
+  "title": "Monetary Policy Implementation: Adapting to a New Environment",
+  "why": "random 2021",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "ac50d40e209f",
+  "date": "2021-02-16",
+  "speaker": "Michelle W. Bowman",
+  "title": "My Perspective on Bank Regulation and Supervision",
+  "why": "random 2021",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "8643054954de",
+  "date": "2021-10-12",
+  "speaker": "Janet L. Yellen",
+  "title": "Remarks by Secretary of the Treasury Janet L. Yellen at the Countdown Summit",
+  "why": "random 2021",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "79c0f39d1fa4",
+  "date": "2022-08-06",
+  "speaker": "Michelle W. Bowman",
+  "title": "Fighting Inflation in Challenging Times",
+  "why": "random 2022",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "2e786306d5ff",
+  "date": "2022-11-30",
+  "speaker": "Jerome H. Powell",
+  "title": "Inflation and the Labor Market",
+  "why": "random 2022",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "ead9878f5972",
+  "date": "2022-08-26",
+  "speaker": "Jerome H. Powell",
+  "title": "Monetary Policy and Price Stability",
+  "why": "random 2022",
+  "v10_relevant": true,
+  "v10_level": 8
+ },
+ {
+  "id": "c119032bb950",
+  "date": "2023-11-16",
+  "speaker": "John C. Williams",
+  "title": "Elementary, Dear Data",
+  "why": "random 2023",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "de723b998268",
+  "date": "2023-02-14",
+  "speaker": "Patrick T. Harker",
+  "title": "The Fed and the Economy: Where We're Going, Where We've Been",
+  "why": "random 2023",
+  "v10_relevant": true,
+  "v10_level": 7
+ },
+ {
+  "id": "64c58995eab2",
+  "date": "2023-06-29",
+  "speaker": "Raphael W. Bostic",
+  "title": "Inflation Should Continue to Fall as Restrictive Policy Bites",
+  "why": "random 2023",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "faf5880b78bc",
+  "date": "2024-12-06",
+  "speaker": "Beth M. Hammack",
+  "title": "Lake Effect: Views from the Fourth District on the Economy and Monetary Policy",
+  "why": "random 2024",
+  "v10_relevant": true,
+  "v10_level": 3
+ },
+ {
+  "id": "39d75866bfa1",
+  "date": "2024-07-11",
+  "speaker": "Lisa D. Cook",
+  "title": "Common Inflation and Monetary Policy Challenges across Countries",
+  "why": "random 2024",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "52fff59129f3",
+  "date": "2024-04-18",
+  "speaker": "Michelle W. Bowman",
+  "title": "Opening Remarks at 2024 New York Fed Regional and Community Banking Conference, New York",
+  "why": "random 2024",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "0c826ae8eee6",
+  "date": "2025-07-22",
+  "speaker": "Jerome H. Powell",
+  "title": "Opening Remarks at Integrated Review of the Capital Framework for Large Banks Conference, Federal Reserve Board, Washington, D.C.",
+  "why": "random 2025",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "47de16f74299",
+  "date": "2025-06-22",
+  "speaker": "Mary C. Daly",
+  "title": "Dynamic Central Bank Communication",
+  "why": "random 2025",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "dd2c17b061f9",
+  "date": "2025-11-17",
+  "speaker": "Philip N. Jefferson",
+  "title": "Economic Outlook and Monetary Policy",
+  "why": "random 2025",
+  "v10_relevant": true,
+  "v10_level": 3
+ },
+ {
+  "id": "cbd687fe606d",
+  "date": "2026-03-30",
+  "speaker": "Williams",
+  "title": "Ferrying Through the Crosscurrents",
+  "why": "random 2026",
+  "v10_relevant": true,
+  "v10_level": 5
+ },
+ {
+  "id": "db0b898573b8",
+  "date": "2026-10-02",
+  "speaker": "Lorie Logan",
+  "title": "Welcome remarks for the Fifth Annual Workshop on the Macroeconomic Implications of Migration",
+  "why": "random 2026",
+  "v10_relevant": false,
+  "v10_level": null
+ },
+ {
+  "id": "0913ebe70e71",
+  "date": "2026-01-03",
+  "speaker": "Paulson",
+  "title": "Does Experiencing High Inflation Change Economic Behavior?",
+  "why": "random 2026",
+  "v10_relevant": false,
+  "v10_level": null
+ }
+]

@@ -1,0 +1,39 @@
+{
+  "fitted_at": "2026-12-09",
+  "scorer_version": "gpt-6-luna:sub-v2",
+  "axes": {
+    "inflation": {
+      "readings": 2007,
+      "params": {
+        "sd_c": 14.234448905950597,
+        "halflife_c": 941.7525128799414,
+        "sd_d": 7.610691524966503,
+        "halflife_d": 181.29733949016486,
+        "noise": 5.81368886200472
+      },
+      "log_likelihood": -7079.145393115779
+    },
+    "labor": {
+      "readings": 2089,
+      "params": {
+        "sd_c": 16.110356176823064,
+        "halflife_c": 730.990015205758,
+        "sd_d": 6.310741259145973,
+        "halflife_d": 188.6377468645651,
+        "noise": 5.6141455087099565
+      },
+      "log_likelihood": -7240.113791518804
+    },
+    "restrictiveness": {
+      "readings": 1478,
+      "params": {
+        "sd_c": 24.247271707254217,
+        "halflife_c": 3011.748295070406,
+        "sd_d": 5.86344182468799,
+        "halflife_d": 167.1120328432548,
+        "noise": 6.079543073138963
+      },
+      "log_likelihood": -5194.356738510164
+    }
+  }
+}

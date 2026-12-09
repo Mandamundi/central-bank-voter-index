@@ -34,8 +34,18 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: uv run score.py
+      # The subindexes are a second pass on the same speeches. They may fail without blocking the main index:
+      # unscored texts are picked up the next day.
+      - name: Score new speeches for the subindexes
+        continue-on-error: true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: uv run score_subindex.py
       - name: Rebuild indexes
         run: uv run build_index.py
+      - name: Rebuild subindexes
+        continue-on-error: true
+        run: uv run build_subindexes.py
       - name: Commit
         run: ../.github/commit.sh fed_speech_index "Daily Fed update"
 

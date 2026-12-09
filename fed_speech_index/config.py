@@ -2,6 +2,7 @@
 from pathlib import Path
 
 import rubric
+import subindex_rubric
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -23,8 +24,17 @@ MAX_IN_FLIGHT = 50                      # cap on waiting requests in direct mode
 BATCH_QUEUE_TOKENS = 15_000_000         # input tokens queued at once in batch mode (the lowest tier allows 20M)
 BATCH_MAX_REQUESTS = 50_000             # Batch API limit per batch
 
+# Subindexes (US - MM AI FOMC Voter Hawkish-Dovish Subindexes): a second scoring pass with subindex_rubric.py on
+# every text that has a v10 score from SUBINDEX_SCORE_FROM on. Same model and settings as v10.
+SUB_SCORES = DATA / "subindex_scores.jsonl"
+SUB_BATCHES = DATA / "subindex_batches.json"
+SUB_FILTER_PARAMS = DATA / "subindex_filter_params.json"   # frozen; refit with build_subindexes.py --refit
+SUB_SCORER_VERSION = f"{MODEL}:{subindex_rubric.VERSION}"
+SUBINDEX_SCORE_FROM = "2008-01-01"
+SUBINDEX_START = "2008-03-01"          # first published day: no texts before 2008 were scored, so Jan-Feb 2008 is filter warm-up
+
 # Index
-START_DATE = "2008-01-01"               # first output date (ISO); None = first day every voter has a score.
+START_DATE = "2008-01-01"              # first output date (ISO); None = first day every voter has a score.
                                         # Before 2008 too few relevant speeches per voter: stances ran years stale.
 
 # Speech collection
