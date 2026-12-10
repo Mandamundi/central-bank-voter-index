@@ -52,16 +52,15 @@ One row per calendar day.
 | `fed_speech_index_band.csv` | `date`, `low`, `high`: 95% band around the index |
 | `fed_speech_disagreement.csv` | `date`, `index`: standard deviation of the voters' estimated stances |
 | `fed_member_scores.csv` | Each voter on each day: latest speech `score`, `level` and its date `as_of` (blank before their first text), and the filtered `estimate` and `estimate_sd` that enter the index |
-| `fomc_voter_inflation_concern.csv`, `fomc_voter_labor_tightness.csv`, `fomc_voter_policy_accommodation.csv` | The three subindexes (`date`, `index`, `low`, `high`), from 2008-03-01; 0-100, above 50 = pushes toward tighter policy. See below |
-| `fomc_voter_hawkish_dovish_subindexes.csv` | `date`, `voter_index`, `inflation_concern`, `labor_tightness`, `policy_accommodation` |
+| `fomc_voter_inflation_outlook.csv`, `fomc_voter_labor_tightness.csv`, `fomc_voter_policy_restrictiveness.csv` | The three subindexes (`date`, `index`, `low`, `high`), from 2008-03-01; 0-100, 50 = at target / at maximum employment / at neutral. See below |
+| `fomc_voter_hawkish_dovish_subindexes.csv` | `date`, `voter_index`, `inflation_outlook`, `labor_tightness`, `policy_restrictiveness` |
 
 ### Subindexes (US - MM AI FOMC Voter Hawkish-Dovish Subindexes)
 A second scoring pass on every text from 2008 on that has a v10 score: `score_subindex.py` asks the voter's own
 judgement on inflation (vs 2% over the coming year), the labor market (vs maximum employment) and the current
 policy stance (vs neutral), each 0-10 or "not addressed" (`subindex_rubric.py`, pinned by `tests/test_subindex.py`).
 `build_subindexes.py` runs each through the stance filter exactly like the main index, with its own frozen
-parameters (`data/subindex_filter_params.json`; refit with `--refit` after a rescore). Policy Accommodation is 100
-minus the restrictiveness reading. Backlog after a rubric change: `uv run score_subindex.py --batch`, rerun until
+parameters (`data/subindex_filter_params.json`; refit with `--refit` after a rescore). Backlog after a rubric change: `uv run score_subindex.py --batch`, rerun until
 done. Pilot and evaluation: `pilot_subindex/` in the repository root; chart: `fed subcomponent/make_chart.py`.
 
 ## One-time setup (local)

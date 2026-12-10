@@ -8,14 +8,17 @@ filter's five parameters per subindex are frozen in data/subindex_filter_params.
     python build_subindexes.py            # rebuild the output files (the daily run)
     python build_subindexes.py --refit    # refit the parameters to all readings, then rebuild
 
-All on 0-100 with 50 = neutral, and above 50 always pushes toward tighter policy. Daily from
-config.SUBINDEX_START. Run after build_index.py (the combined file includes the main index).
+All on 0-100 with 50 = at target / at maximum employment / at neutral. Daily from config.SUBINDEX_START.
+Run after build_index.py (the combined file includes the main index).
 
-  fomc_voter_inflation_concern.csv     0 = worried inflation is too low, 50 = on target, 100 = worried it is too high
-  fomc_voter_labor_tightness.csv       0 = lots of slack, 50 = maximum employment, 100 = overheating
-  fomc_voter_policy_accommodation.csv  0 = very restrictive, 50 = neutral, 100 = very loose (100 - restrictiveness)
+  fomc_voter_inflation_outlook.csv        where voters expect inflation vs 2%: 0 = well below, 50 = at 2%, 100 = well above
+  fomc_voter_labor_tightness.csv          labor market vs maximum employment: 0 = lots of slack, 50 = at it, 100 = overheating
+  fomc_voter_policy_restrictiveness.csv   current policy vs neutral: 0 = very loose, 50 = neutral, 100 = very tight
      each: date, index, low, high (95% band)
-  fomc_voter_hawkish_dovish_subindexes.csv  date, voter_index, inflation_concern, labor_tightness, policy_accommodation
+  fomc_voter_hawkish_dovish_subindexes.csv  date, voter_index, inflation_outlook, labor_tightness, policy_restrictiveness
+
+Inflation and labor say what the economy calls for; restrictiveness says how much policy already does. Voters
+lean toward hikes when the first is above the second, and toward cuts when it is below.
 """
 from __future__ import annotations
 
@@ -33,9 +36,9 @@ from score_subindex import load_sub_scores
 
 # (output stem, combined-file column, scored axis, flip)
 SUBINDEXES = [
-    ("fomc_voter_inflation_concern", "inflation_concern", "inflation", False),
+    ("fomc_voter_inflation_outlook", "inflation_outlook", "inflation", False),
     ("fomc_voter_labor_tightness", "labor_tightness", "labor", False),
-    ("fomc_voter_policy_accommodation", "policy_accommodation", "restrictiveness", True),
+    ("fomc_voter_policy_restrictiveness", "policy_restrictiveness", "restrictiveness", False),
 ]
 COMBINED = "fomc_voter_hawkish_dovish_subindexes"
 

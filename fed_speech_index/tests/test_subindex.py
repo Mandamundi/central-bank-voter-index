@@ -39,7 +39,12 @@ class SubindexTests(unittest.TestCase):
         with mock.patch.object(build_subindexes.build_index, "filtered_days", return_value=(None, [day])):
             return build_subindexes.series(speeches, None, None, PARAMS, flip)
 
-    def test_policy_accommodation_is_restrictiveness_flipped(self):
+    def test_no_published_subindex_is_flipped(self):
+        # all three are published on their own scale: 50 = at target / maximum employment / neutral
+        self.assertEqual([flip for *_, flip in build_subindexes.SUBINDEXES], [False, False, False])
+        self.assertEqual([axis for _, _, axis, _ in build_subindexes.SUBINDEXES], ["inflation", "labor", "restrictiveness"])
+
+    def test_flip_reverses_value_and_band(self):
         (_, v, lo, hi), = self._rows(flip=False)
         (_, fv, flo, fhi), = self._rows(flip=True)
         self.assertAlmostEqual(fv, 100 - v)
