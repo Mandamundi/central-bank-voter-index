@@ -42114,7 +42114,7 @@
     "status": "excluded"
   },
   "https://www.atlantafed.org/news-and-events/speeches/2020/05/04/tkac-monetary-policy": {
-    "attempts": 5,
+    "attempts": 6,
     "collector_version": "v4",
     "entry": {
       "date": "2020-05-04",
@@ -42125,9 +42125,9 @@
       "url": "https://www.atlantafed.org/news-and-events/speeches/2020/05/04/tkac-monetary-policy"
     },
     "http_status": 404,
-    "last_attempt": "2026-11-04T15:00:43.146690+00:00",
+    "last_attempt": "2026-12-14T01:34:23.650875+00:00",
     "reason": "HTTP Error 404: ",
-    "retry_after": "2026-12-04T15:00:43.146690+00:00",
+    "retry_after": "2027-01-13T01:34:23.650875+00:00",
     "source": "atlanta",
     "status": "http_failure"
   },
@@ -48282,7 +48282,7 @@
     "status": "excluded"
   },
   "https://www.chicagofed.org/publications/speeches/2010/01-13-corridor-speech": {
-    "attempts": 9,
+    "attempts": 10,
     "collector_version": "v4",
     "entry": {
       "date": "2010-01-13",
@@ -48292,14 +48292,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/01-13-corridor-speech"
     },
-    "last_attempt": "2026-10-30T13:46:45.269029+00:00",
+    "last_attempt": "2026-12-14T01:34:26.370406+00:00",
     "reason": "metadata missing: speaker (date=2010-01-10, speaker=None)",
-    "retry_after": "2026-11-29T13:46:45.269029+00:00",
+    "retry_after": "2027-01-13T01:34:26.370406+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/03-04-cfa-speech": {
-    "attempts": 10,
+    "attempts": 11,
     "collector_version": "v4",
     "entry": {
       "date": "2010-03-04",
@@ -48309,14 +48309,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/03-04-cfa-speech"
     },
-    "last_attempt": "2026-10-30T13:46:46.214273+00:00",
+    "last_attempt": "2026-12-14T01:34:27.241478+00:00",
     "reason": "metadata missing: speaker (date=2010-03-03, speaker=None)",
-    "retry_after": "2026-11-29T13:46:46.214273+00:00",
+    "retry_after": "2027-01-13T01:34:27.241478+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/03-09-nabe3-speech": {
-    "attempts": 9,
+    "attempts": 10,
     "collector_version": "v4",
     "entry": {
       "date": "2010-03-09",
@@ -48326,14 +48326,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/03-09-nabe3-speech"
     },
-    "last_attempt": "2026-10-30T13:46:47.237490+00:00",
+    "last_attempt": "2026-12-14T01:34:28.344757+00:00",
     "reason": "metadata missing: speaker (date=2010-03-09, speaker=None)",
-    "retry_after": "2026-11-29T13:46:47.237490+00:00",
+    "retry_after": "2027-01-13T01:34:28.344757+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/03-30-irrna-speech": {
-    "attempts": 10,
+    "attempts": 11,
     "collector_version": "v4",
     "entry": {
       "date": "2010-03-30",
@@ -48343,14 +48343,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/03-30-irrna-speech"
     },
-    "last_attempt": "2026-10-30T13:46:48.314549+00:00",
+    "last_attempt": "2026-12-14T01:34:29.315131+00:00",
     "reason": "metadata missing: speaker (date=2010-03-30, speaker=None)",
-    "retry_after": "2026-11-29T13:46:48.314549+00:00",
+    "retry_after": "2027-01-13T01:34:29.315131+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/05-14-wesleyan-speech": {
-    "attempts": 10,
+    "attempts": 11,
     "collector_version": "v4",
     "entry": {
       "date": "2010-05-14",
@@ -48360,14 +48360,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/05-14-wesleyan-speech"
     },
-    "last_attempt": "2026-10-30T13:46:49.286948+00:00",
+    "last_attempt": "2026-12-14T01:34:30.240405+00:00",
     "reason": "metadata missing: speaker (date=2010-05-14, speaker=None)",
-    "retry_after": "2026-11-29T13:46:49.286948+00:00",
+    "retry_after": "2027-01-13T01:34:30.240405+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/06-03-korea-speech": {
-    "attempts": 9,
+    "attempts": 10,
     "collector_version": "v4",
     "entry": {
       "date": "2010-06-03",
@@ -48377,14 +48377,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/06-03-korea-speech"
     },
-    "last_attempt": "2026-10-30T13:46:50.154686+00:00",
+    "last_attempt": "2026-12-14T01:34:31.253784+00:00",
     "reason": "metadata missing: speaker (date=2010-06-01, speaker=None)",
-    "retry_after": "2026-11-29T13:46:50.154686+00:00",
+    "retry_after": "2027-01-13T01:34:31.253784+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/06-08-ucc-speech": {
-    "attempts": 10,
+    "attempts": 11,
     "collector_version": "v4",
     "entry": {
       "date": "2010-06-08",
@@ -48394,14 +48394,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/06-08-ucc-speech"
     },
-    "last_attempt": "2026-10-30T13:46:51.228261+00:00",
+    "last_attempt": "2026-12-14T01:34:32.274047+00:00",
     "reason": "metadata missing: speaker (date=2010-06-08, speaker=None)",
-    "retry_after": "2026-11-29T13:46:51.228261+00:00",
+    "retry_after": "2027-01-13T01:34:32.274047+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/08-24-indianapolis-speech": {
-    "attempts": 10,
+    "attempts": 11,
     "collector_version": "v4",
     "entry": {
       "date": "2010-08-24",
@@ -48411,14 +48411,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/08-24-indianapolis-speech"
     },
-    "last_attempt": "2026-10-30T13:46:52.138983+00:00",
+    "last_attempt": "2026-12-14T01:34:33.294589+00:00",
     "reason": "metadata missing: speaker (date=2010-08-24, speaker=None)",
-    "retry_after": "2026-11-29T13:46:52.138983+00:00",
+    "retry_after": "2027-01-13T01:34:33.294589+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/09-01-reo-speech": {
-    "attempts": 10,
+    "attempts": 11,
     "collector_version": "v4",
     "entry": {
       "date": "2010-09-01",
@@ -48428,14 +48428,14 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/09-01-reo-speech"
     },
-    "last_attempt": "2026-10-30T13:46:53.237141+00:00",
+    "last_attempt": "2026-12-14T01:34:34.290742+00:00",
     "reason": "metadata missing: speaker (date=2010-09-01, speaker=None)",
-    "retry_after": "2026-11-29T13:46:53.237141+00:00",
+    "retry_after": "2027-01-13T01:34:34.290742+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
   "https://www.chicagofed.org/publications/speeches/2010/09-03-otc-speech": {
-    "attempts": 10,
+    "attempts": 11,
     "collector_version": "v4",
     "entry": {
       "date": "2010-09-03",
@@ -48445,9 +48445,9 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2010/09-03-otc-speech"
     },
-    "last_attempt": "2026-10-30T13:46:54.154085+00:00",
+    "last_attempt": "2026-12-14T01:34:35.327171+00:00",
     "reason": "metadata missing: speaker (date=2010-09-03, speaker=None)",
-    "retry_after": "2026-11-29T13:46:54.154085+00:00",
+    "retry_after": "2027-01-13T01:34:35.327171+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
@@ -49005,7 +49005,7 @@
     "status": "excluded"
   },
   "https://www.chicagofed.org/publications/speeches/2013/test": {
-    "attempts": 9,
+    "attempts": 10,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -49015,9 +49015,9 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2013/test"
     },
-    "last_attempt": "2026-10-30T13:46:55.209243+00:00",
+    "last_attempt": "2026-12-14T01:34:36.141920+00:00",
     "reason": "metadata missing: date (date=None, speaker=Charles Evans)",
-    "retry_after": "2026-11-29T13:46:55.209243+00:00",
+    "retry_after": "2027-01-13T01:34:36.141920+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
@@ -49342,7 +49342,7 @@
     "status": "excluded"
   },
   "https://www.chicagofed.org/publications/speeches/2015/cautious-approach-to-monetary-policy-normalization": {
-    "attempts": 9,
+    "attempts": 10,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -49352,9 +49352,9 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2015/cautious-approach-to-monetary-policy-normalization"
     },
-    "last_attempt": "2026-10-30T13:46:56.183129+00:00",
+    "last_attempt": "2026-12-14T01:34:37.226649+00:00",
     "reason": "metadata missing: date (date=None, speaker=Charles Evans)",
-    "retry_after": "2026-11-29T13:46:56.183129+00:00",
+    "retry_after": "2027-01-13T01:34:37.226649+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
@@ -49375,7 +49375,7 @@
     "status": "excluded"
   },
   "https://www.chicagofed.org/publications/speeches/2015/monetary-policy-avoiding-hazards-cfa-milwaukee-evans": {
-    "attempts": 9,
+    "attempts": 10,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -49385,9 +49385,9 @@
       "title": null,
       "url": "https://www.chicagofed.org/publications/speeches/2015/monetary-policy-avoiding-hazards-cfa-milwaukee-evans"
     },
-    "last_attempt": "2026-10-30T13:46:57.163372+00:00",
+    "last_attempt": "2026-12-14T01:34:38.185187+00:00",
     "reason": "metadata missing: date (date=None, speaker=Charles Evans)",
-    "retry_after": "2026-11-29T13:46:57.163372+00:00",
+    "retry_after": "2027-01-13T01:34:38.185187+00:00",
     "source": "chicago",
     "status": "metadata_failure"
   },
@@ -68293,6 +68293,23 @@
     "speech_id": "43046d387b8e",
     "status": "stored"
   },
+  "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm": {
+    "attempts": 1,
+    "collector_version": "v4",
+    "entry": {
+      "date": null,
+      "pdf": null,
+      "source": "board",
+      "speaker": null,
+      "title": null,
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
+    },
+    "last_attempt": "2026-12-14T01:34:03.125960+00:00",
+    "reason": "speech extracted",
+    "source": "board",
+    "speech_id": "872daae65ae4",
+    "status": "stored"
+  },
   "https://www.federalreserve.gov/newsevents/speech/brainard20141202a.htm": {
     "attempts": 1,
     "collector_version": "v2",
@@ -70190,6 +70207,40 @@
     "reason": "existing speech",
     "source": "board",
     "speech_id": "da589d091984",
+    "status": "stored"
+  },
+  "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm": {
+    "attempts": 1,
+    "collector_version": "v4",
+    "entry": {
+      "date": null,
+      "pdf": null,
+      "source": "board",
+      "speaker": null,
+      "title": null,
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm"
+    },
+    "last_attempt": "2026-12-14T01:34:04.121947+00:00",
+    "reason": "speech extracted",
+    "source": "board",
+    "speech_id": "70cbddf698cc",
+    "status": "stored"
+  },
+  "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm": {
+    "attempts": 1,
+    "collector_version": "v4",
+    "entry": {
+      "date": null,
+      "pdf": null,
+      "source": "board",
+      "speaker": null,
+      "title": null,
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+    },
+    "last_attempt": "2026-12-14T01:34:02.127126+00:00",
+    "reason": "speech extracted",
+    "source": "board",
+    "speech_id": "9ee74edd653c",
     "status": "stored"
   },
   "https://www.federalreserve.gov/newsevents/speech/duke20090211a.htm": {
@@ -76237,6 +76288,23 @@
     "speech_id": "f3a7a0153bea",
     "status": "stored"
   },
+  "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm": {
+    "attempts": 1,
+    "collector_version": "v4",
+    "entry": {
+      "date": null,
+      "pdf": null,
+      "source": "board",
+      "speaker": null,
+      "title": null,
+      "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm"
+    },
+    "last_attempt": "2026-12-14T01:34:05.100980+00:00",
+    "reason": "speech extracted",
+    "source": "board",
+    "speech_id": "9f99aaf0a074",
+    "status": "stored"
+  },
   "https://www.federalreserve.gov/newsevents/speech/warsh20060718a.htm": {
     "attempts": 1,
     "collector_version": "v2",
@@ -77131,6 +77199,23 @@
     "reason": "speech extracted",
     "source": "board",
     "speech_id": "e2e8a3191107",
+    "status": "stored"
+  },
+  "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm": {
+    "attempts": 1,
+    "collector_version": "v4",
+    "entry": {
+      "date": null,
+      "pdf": null,
+      "source": "board",
+      "speaker": null,
+      "title": null,
+      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"
+    },
+    "last_attempt": "2026-12-14T01:34:06.121531+00:00",
+    "reason": "speech extracted",
+    "source": "board",
+    "speech_id": "c1d8d98e973a",
     "status": "stored"
   },
   "https://www.federalreserve.gov/newsevents/testimony/gibson20231205a.htm": {
@@ -82790,7 +82875,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/2002-Hoenig-Agricultural-lenders-09-23/": {
-    "attempts": 7,
+    "attempts": 8,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -82800,9 +82885,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/2002-Hoenig-Agricultural-lenders-09-23/"
     },
-    "last_attempt": "2026-10-30T13:47:08.028384+00:00",
+    "last_attempt": "2026-12-14T01:34:51.215998+00:00",
     "reason": "metadata missing: speaker (date=2002-09-23, speaker=None)",
-    "retry_after": "2026-11-29T13:47:08.028384+00:00",
+    "retry_after": "2027-01-13T01:34:51.215998+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -82841,7 +82926,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/2003-Hoenig-US-Economic-10-07/": {
-    "attempts": 7,
+    "attempts": 8,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -82851,14 +82936,14 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/2003-Hoenig-US-Economic-10-07/"
     },
-    "last_attempt": "2026-10-30T13:47:09.113311+00:00",
+    "last_attempt": "2026-12-14T01:34:52.457184+00:00",
     "reason": "metadata missing: speaker (date=2003-10-07, speaker=None)",
-    "retry_after": "2026-11-29T13:47:09.113311+00:00",
+    "retry_after": "2027-01-13T01:34:52.457184+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
   "https://www.kansascityfed.org/speeches/2003-Hoenig-US-Economy-05-13/": {
-    "attempts": 7,
+    "attempts": 8,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -82868,9 +82953,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/2003-Hoenig-US-Economy-05-13/"
     },
-    "last_attempt": "2026-10-30T13:47:10.150449+00:00",
+    "last_attempt": "2026-12-14T01:34:53.248200+00:00",
     "reason": "metadata missing: speaker (date=2003-05-13, speaker=None)",
-    "retry_after": "2026-11-29T13:47:10.150449+00:00",
+    "retry_after": "2027-01-13T01:34:53.248200+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -85609,7 +85694,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/2016-george-kc-07-01/": {
-    "attempts": 13,
+    "attempts": 14,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -85619,9 +85704,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/2016-george-kc-07-01/"
     },
-    "last_attempt": "2026-10-30T13:47:11.326251+00:00",
+    "last_attempt": "2026-12-14T01:34:54.558442+00:00",
     "reason": "metadata missing: date (date=None, speaker=Esther L. George)",
-    "retry_after": "2026-11-29T13:47:11.326251+00:00",
+    "retry_after": "2027-01-13T01:34:54.558442+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -87915,7 +88000,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/2018-george-katf-kansascity-03-28/": {
-    "attempts": 8,
+    "attempts": 9,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -87926,9 +88011,9 @@
       "url": "https://www.kansascityfed.org/speeches/2018-george-katf-kansascity-03-28/"
     },
     "http_status": null,
-    "last_attempt": "2026-10-30T13:47:32.392114+00:00",
+    "last_attempt": "2026-12-14T01:35:11.887538+00:00",
     "reason": "Publisher returned an error page instead of the speech",
-    "retry_after": "2026-11-29T13:47:32.392114+00:00",
+    "retry_after": "2027-01-13T01:35:11.887538+00:00",
     "source": "kansascity",
     "status": "request_failure"
   },
@@ -89491,7 +89576,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/2025-kc-economic-outlook-conference/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -89501,9 +89586,10 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/2025-kc-economic-outlook-conference/"
     },
-    "last_attempt": "2026-10-30T13:47:15.489189+00:00",
-    "reason": "no prepared speech text (0 chars)",
-    "retry_after": "2026-11-29T13:47:15.489189+00:00",
+    "http_status": null,
+    "last_attempt": "2026-12-14T01:34:57.744746+00:00",
+    "reason": "expected name token at '<![_\\x0b�\\x15���\\u05fc>\\x02F�Up�\\x19ז'",
+    "retry_after": "2027-01-13T01:34:57.744746+00:00",
     "source": "kansascity",
     "status": "extraction_failure"
   },
@@ -89884,7 +89970,7 @@
     "status": "stored"
   },
   "https://www.kansascityfed.org/speeches/agriculture-and-the-federal-reserve/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -89894,9 +89980,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/agriculture-and-the-federal-reserve/"
     },
-    "last_attempt": "2026-10-30T13:47:16.319550+00:00",
+    "last_attempt": "2026-12-14T01:34:58.748919+00:00",
     "reason": "metadata missing: date (date=None, speaker=Jeff Schmid)",
-    "retry_after": "2026-11-29T13:47:16.319550+00:00",
+    "retry_after": "2027-01-13T01:34:58.748919+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -90182,7 +90268,7 @@
     "status": "stored"
   },
   "https://www.kansascityfed.org/speeches/dissent-statement-by-jeff-schmid-speech-december-2025/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -90192,14 +90278,14 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/dissent-statement-by-jeff-schmid-speech-december-2025/"
     },
-    "last_attempt": "2026-10-30T13:47:17.655416+00:00",
+    "last_attempt": "2026-12-14T01:34:59.778716+00:00",
     "reason": "metadata missing: speaker (date=2025-12-12, speaker=None)",
-    "retry_after": "2026-11-29T13:47:17.655416+00:00",
+    "retry_after": "2027-01-13T01:34:59.778716+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
   "https://www.kansascityfed.org/speeches/dissent-statement-by-jeff-schmid-speech/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -90209,9 +90295,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/dissent-statement-by-jeff-schmid-speech/"
     },
-    "last_attempt": "2026-10-30T13:47:18.478764+00:00",
+    "last_attempt": "2026-12-14T01:35:00.754007+00:00",
     "reason": "metadata missing: speaker (date=2025-10-31, speaker=None)",
-    "retry_after": "2026-11-29T13:47:18.478764+00:00",
+    "retry_after": "2027-01-13T01:35:00.754007+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -90377,7 +90463,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/economic-outlook-amid-heightened-uncertainty-kansas-ccim/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -90387,9 +90473,10 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/economic-outlook-amid-heightened-uncertainty-kansas-ccim/"
     },
-    "last_attempt": "2026-10-30T13:47:24.460706+00:00",
-    "reason": "no prepared speech text (0 chars)",
-    "retry_after": "2026-11-29T13:47:24.460706+00:00",
+    "http_status": null,
+    "last_attempt": "2026-12-14T01:35:04.828085+00:00",
+    "reason": "expected name token at '<![�7@n\\n\\\\{����g��C��'",
+    "retry_after": "2027-01-13T01:35:04.828085+00:00",
     "source": "kansascity",
     "status": "extraction_failure"
   },
@@ -90940,7 +91027,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/global-perspectives-with-jeff-schmid/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -90950,14 +91037,14 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/global-perspectives-with-jeff-schmid/"
     },
-    "last_attempt": "2026-10-30T13:47:25.744829+00:00",
+    "last_attempt": "2026-12-14T01:35:05.669928+00:00",
     "reason": "metadata missing: date, speaker (date=None, speaker=None)",
-    "retry_after": "2026-11-29T13:47:25.744829+00:00",
+    "retry_after": "2027-01-13T01:35:05.669928+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
   "https://www.kansascityfed.org/speeches/global-perspectives-with-jeffrey-schmid/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -90967,9 +91054,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/global-perspectives-with-jeffrey-schmid/"
     },
-    "last_attempt": "2026-10-30T13:47:28.266420+00:00",
+    "last_attempt": "2026-12-14T01:35:07.656444+00:00",
     "reason": "no prepared speech text (252 chars)",
-    "retry_after": "2026-11-29T13:47:28.266420+00:00",
+    "retry_after": "2027-01-13T01:35:07.656444+00:00",
     "source": "kansascity",
     "status": "extraction_failure"
   },
@@ -91995,7 +92082,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/resolutions-for-a-new-year/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -92005,9 +92092,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/resolutions-for-a-new-year/"
     },
-    "last_attempt": "2026-10-30T13:47:28.623058+00:00",
+    "last_attempt": "2026-12-14T01:35:08.544788+00:00",
     "reason": "metadata missing: date (date=None, speaker=Jeff Schmid)",
-    "retry_after": "2026-11-29T13:47:28.623058+00:00",
+    "retry_after": "2027-01-13T01:35:08.544788+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -92221,7 +92308,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/sly-econ-supply-chain-dev-and-imp-co-2022-03-23/": {
-    "attempts": 7,
+    "attempts": 8,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -92231,9 +92318,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/sly-econ-supply-chain-dev-and-imp-co-2022-03-23/"
     },
-    "last_attempt": "2026-10-30T13:47:30.158312+00:00",
+    "last_attempt": "2026-12-14T01:35:09.770703+00:00",
     "reason": "metadata missing: date (date=None, speaker=Nicholas Sly)",
-    "retry_after": "2026-11-29T13:47:30.158312+00:00",
+    "retry_after": "2027-01-13T01:35:09.770703+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -92337,7 +92424,7 @@
     "status": "stored"
   },
   "https://www.kansascityfed.org/speeches/the-economic-outlook-and-monetary-policy-2026/": {
-    "attempts": 6,
+    "attempts": 7,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -92347,9 +92434,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/the-economic-outlook-and-monetary-policy-2026/"
     },
-    "last_attempt": "2026-10-30T13:47:32.011257+00:00",
+    "last_attempt": "2026-12-14T01:35:11.396629+00:00",
     "reason": "metadata missing: speaker (date=2026-01-15, speaker=None)",
-    "retry_after": "2026-11-29T13:47:32.011257+00:00",
+    "retry_after": "2027-01-13T01:35:11.396629+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -92439,7 +92526,7 @@
     "status": "excluded"
   },
   "https://www.kansascityfed.org/speeches/the-economic-outlook-monetary-policy-and-payments/": {
-    "attempts": 3,
+    "attempts": 4,
     "collector_version": "v4",
     "entry": {
       "date": null,
@@ -92449,9 +92536,9 @@
       "title": null,
       "url": "https://www.kansascityfed.org/speeches/the-economic-outlook-monetary-policy-and-payments/"
     },
-    "last_attempt": "2026-11-20T03:00:08.500076+00:00",
+    "last_attempt": "2026-12-14T01:34:48.769385+00:00",
     "reason": "metadata missing: date, speaker (date=None, speaker=None)",
-    "retry_after": "2026-11-24T03:00:08.500076+00:00",
+    "retry_after": "2026-12-22T01:34:48.769385+00:00",
     "source": "kansascity",
     "status": "metadata_failure"
   },
@@ -95260,7 +95347,7 @@
     "status": "excluded"
   },
   "https://www.minneapolisfed.org/article/2016/wsj-computer-cant-do-the-feds-job": {
-    "attempts": 5,
+    "attempts": 6,
     "collector_version": "v4",
     "entry": {
       "date": "2016-12-19",
@@ -95270,9 +95357,9 @@
       "title": "WSJ: Computer Can’t Do the Fed’s Job",
       "url": "https://www.minneapolisfed.org/article/2016/wsj-computer-cant-do-the-feds-job"
     },
-    "last_attempt": "2026-11-11T14:52:26.457997+00:00",
+    "last_attempt": "2026-12-14T01:34:43.560096+00:00",
     "reason": "no prepared speech text (594 chars)",
-    "retry_after": "2026-11-27T14:52:26.457997+00:00",
+    "retry_after": "2027-01-13T01:34:43.560096+00:00",
     "source": "minneapolis",
     "status": "extraction_failure"
   },
@@ -108136,6 +108223,23 @@
     "speech_id": "753745fa1d81",
     "status": "stored"
   },
+  "https://www.newyorkfed.org/newsevents/speeches/2026/ath261204": {
+    "attempts": 1,
+    "collector_version": "v4",
+    "entry": {
+      "date": "2026-12-04",
+      "pdf": null,
+      "source": "ny",
+      "speaker": "Athreya",
+      "title": "Ethical Artificial Intelligence: A Macroeconomic Perspective",
+      "url": "https://www.newyorkfed.org/newsevents/speeches/2026/ath261204"
+    },
+    "last_attempt": "2026-12-14T01:34:08.759256+00:00",
+    "reason": "no prepared speech text (268 chars)",
+    "retry_after": "2026-12-15T01:34:08.759256+00:00",
+    "source": "ny",
+    "status": "extraction_failure"
+  },
   "https://www.newyorkfed.org/newsevents/speeches/2026/cet260715": {
     "attempts": 6,
     "collector_version": "v4",
@@ -108167,6 +108271,23 @@
     "reason": "not a speech (title)",
     "source": "ny",
     "status": "excluded"
+  },
+  "https://www.newyorkfed.org/newsevents/speeches/2026/lu261116": {
+    "attempts": 1,
+    "collector_version": "v4",
+    "entry": {
+      "date": "2026-11-16",
+      "pdf": null,
+      "source": "ny",
+      "speaker": "Lu",
+      "title": "Evolving Central Bank Financial Risk Management; Lessons from the Past, Navigating the Future",
+      "url": "https://www.newyorkfed.org/newsevents/speeches/2026/lu261116"
+    },
+    "last_attempt": "2026-12-14T01:34:10.711803+00:00",
+    "reason": "speech extracted",
+    "source": "ny",
+    "speech_id": "617a28e45980",
+    "status": "stored"
   },
   "https://www.newyorkfed.org/newsevents/speeches/2026/mar260624": {
     "attempts": 1,
@@ -108388,6 +108509,23 @@
     "reason": "existing speech",
     "source": "ny",
     "speech_id": "c7fd396bc1ed",
+    "status": "stored"
+  },
+  "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123": {
+    "attempts": 1,
+    "collector_version": "v4",
+    "entry": {
+      "date": "2026-11-23",
+      "pdf": null,
+      "source": "ny",
+      "speaker": "Williams",
+      "title": "The Economic Mixdown",
+      "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261123"
+    },
+    "last_attempt": "2026-12-14T01:34:09.711625+00:00",
+    "reason": "speech extracted",
+    "source": "ny",
+    "speech_id": "c7b25865c7b1",
     "status": "stored"
   },
   "https://www.philadelphiafed.org/the-economy/monetary-policy/191113-feds-harker-on-rates-we-should-hold-steady": {
